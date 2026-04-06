@@ -3,3 +3,5 @@ frontend/.env
 backend/__pycache__/
 frontend/dist/
 /package-lock.json
+/frontend/README.md
+/frontend/public/
